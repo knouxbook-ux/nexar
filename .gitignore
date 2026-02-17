@@ -63,3 +63,8 @@ Thumbs.db
 
 # Webdev artifacts (checkpoint zips, migrations, etc.)
 .webdev/
+
+.env
+SECURE_CREDENTIALS.txt
+secure-keys.txt
+service-account.json
