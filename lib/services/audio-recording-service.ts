@@ -3,7 +3,7 @@
  * Handles audio recording with noise reduction and normalization
  */
 
-import { EventEmitter } from "events";
+import EventEmitter from 'eventemitter3';
 
 // Check if we're in a web environment
 const isWeb = typeof window !== 'undefined' && !('documentDirectory' in (global as any));
@@ -238,3 +238,4 @@ class AudioRecordingService extends EventEmitter {
 }
 
 export const audioRecordingService = new AudioRecordingService();
+
